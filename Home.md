@@ -1,6 +1,1 @@
-고쳐보자
-
-1
-2
-3
-4
+Welcome to the MyApplication wiki!
